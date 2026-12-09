@@ -1,0 +1,1020 @@
+# Translation of Odoo Server.
+# This file contains the translation of the following modules:
+# 	* odoo_dingtalk
+#
+msgid ""
+msgstr ""
+"Project-Id-Version: Odoo Server 20.0-20261205\n"
+"Report-Msgid-Bugs-To: \n"
+"POT-Creation-Date: 2026-12-09 07:09+0000\n"
+"PO-Revision-Date: 2026-12-09 07:09+0000\n"
+"Last-Translator: \n"
+"Language-Team: \n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: \n"
+"Plural-Forms: \n"
+
+#. module: odoo_dingtalk
+#: model:ir.module.module,description:base.module_odoo_dingtalk
+msgid ""
+"\n"
+"Odoo integration with DingTalk (Alibaba).\n"
+"\n"
+"* Keep the DingTalk application credentials per company\n"
+"* Synchronize DingTalk departments into Odoo departments\n"
+"* Synchronize DingTalk employees into employee records\n"
+"* Optionally create Odoo users for the employees and reuse their DingTalk avatar\n"
+"* Daily scheduled synchronization, plus on-demand synchronization wizards\n"
+"* Connect the DingTalk MCP services (bot messages, work notifications, todo, calendar,\n"
+"  AI sheets...) through their Streamable HTTP endpoint: connection test, tool\n"
+"  synchronization, a call playground, call logs and in-backend documentation\n"
+msgstr "Odoo 与钉钉（阿里巴巴）集成。\n\n* 按公司维护钉钉应用凭证\n* 将钉钉部门同步为 Odoo 部门\n* 将钉钉员工同步为员工档案\n* 可选：为员工创建 Odoo 用户并复用其钉钉头像\n* 支持每日定时同步，并提供手动同步向导\n* 通过 Streamable HTTP 接入地址连接钉钉 MCP 服务（机器人消息、工作通知、待办、日历、AI 表格等）：连接测试、工具同步、试运行、调用日志与后台说明文档"
+
+#. module: odoo_dingtalk
+#. odoo-python
+#: code:addons/odoo_dingtalk/models/dingtalk_mcp_server.py:0
+msgid "%(count)s no longer exposed and archived."
+msgstr "%(count)s 个工具已不再提供，已归档。"
+
+#. module: odoo_dingtalk
+#. odoo-python
+#: code:addons/odoo_dingtalk/models/dingtalk_mcp_server.py:0
+msgid "%(created)s tool(s) added, %(updated)s updated."
+msgstr "新增 %(created)s 个工具，更新 %(updated)s 个。"
+
+#. module: odoo_dingtalk
+#. odoo-python
+#: code:addons/odoo_dingtalk/wizard/dingtalk_mcp_call_wizard.py:0
+msgid "(the tool returned no content)"
+msgstr "（工具未返回内容）"
+
+#. module: odoo_dingtalk
+#: model_terms:ir.ui.view,arch_db:odoo_dingtalk.view_dingtalk_mcp_server_form
+msgid ""
+"<strong>Copy the endpoint from the DingTalk MCP market, paste it below, then"
+" run Test Connection and Synchronize Tools.</strong>"
+msgstr "<strong>从钉钉 MCP 广场复制接入地址并粘贴到下方，然后依次执行「测试连接」与「同步工具」。</strong>"
+
+#. module: odoo_dingtalk
+#: model_terms:ir.ui.view,arch_db:odoo_dingtalk.view_dingtalk_setting_form
+msgid "<strong>DingTalk MCP services are configured separately.</strong>"
+msgstr "<strong>钉钉 MCP 服务在独立的配置菜单中维护。</strong>"
+
+#. module: odoo_dingtalk
+#. odoo-python
+#: code:addons/odoo_dingtalk/wizard/hr_employee_wizard.py:0
+msgid ""
+"A synchronization is already running in the background, please check the "
+"employees afterwards."
+msgstr "正在后台同步数据，请稍后在人员档案中查看数据。"
+
+#. module: odoo_dingtalk
+#. odoo-python
+#: code:addons/odoo_dingtalk/models/dingtalk_mcp_server.py:0
+msgid "A tool name is required."
+msgstr "必须填写工具名称。"
+
+#. module: odoo_dingtalk
+#: model:ir.model.fields,field_description:odoo_dingtalk.field_dingtalk_mcp_server__api_key
+msgid "Access Key"
+msgstr "访问密钥"
+
+#. module: odoo_dingtalk
+#: model:ir.model.fields,field_description:odoo_dingtalk.field_dingtalk_mcp_server__active
+#: model:ir.model.fields,field_description:odoo_dingtalk.field_dingtalk_mcp_tool__active
+#: model:ir.model.fields,field_description:odoo_dingtalk.field_dingtalk_setting__active
+msgid "Active"
+msgstr "有效"
+
+#. module: odoo_dingtalk
+#: model:ir.model.fields,field_description:odoo_dingtalk.field_hr_employee__dingtalk_active
+msgid "Active Status"
+msgstr "激活状态"
+
+#. module: odoo_dingtalk
+#: model_terms:ir.actions.act_window,help:odoo_dingtalk.dingtalk_mcp_server_act_window
+msgid "Add a DingTalk MCP service"
+msgstr "新增钉钉 MCP 服务"
+
+#. module: odoo_dingtalk
+#: model:ir.model.fields,field_description:odoo_dingtalk.field_dingtalk_setting__agent_id
+msgid "Agent ID"
+msgstr "Agent Id"
+
+#. module: odoo_dingtalk
+#: model:ir.model.fields,field_description:odoo_dingtalk.field_dingtalk_setting__app_key
+msgid "App Key"
+msgstr "AppKey"
+
+#. module: odoo_dingtalk
+#: model:ir.model.fields,field_description:odoo_dingtalk.field_dingtalk_setting__app_secret
+msgid "App Secret"
+msgstr "AppSecret"
+
+#. module: odoo_dingtalk
+#: model:ir.actions.act_window,name:odoo_dingtalk.dingtalk_setting_act_window
+#: model:ir.ui.menu,name:odoo_dingtalk.menu_dingtalk_setting
+msgid "Application Configuration"
+msgstr "应用配置"
+
+#. module: odoo_dingtalk
+#: model_terms:ir.ui.view,arch_db:odoo_dingtalk.view_dingtalk_mcp_server_form
+#: model_terms:ir.ui.view,arch_db:odoo_dingtalk.view_dingtalk_mcp_server_search
+#: model_terms:ir.ui.view,arch_db:odoo_dingtalk.view_dingtalk_mcp_tool_search
+#: model_terms:ir.ui.view,arch_db:odoo_dingtalk.view_dingtalk_setting_form
+msgid "Archived"
+msgstr "已存档"
+
+#. module: odoo_dingtalk
+#: model:ir.model.fields,field_description:odoo_dingtalk.field_dingtalk_mcp_log__arguments
+#: model_terms:ir.ui.view,arch_db:odoo_dingtalk.view_dingtalk_mcp_log_form
+msgid "Arguments"
+msgstr "调用参数"
+
+#. module: odoo_dingtalk
+#: model_terms:ir.ui.view,arch_db:odoo_dingtalk.view_dingtalk_mcp_call_wizard_form
+msgid "Arguments (JSON object)"
+msgstr "调用参数（JSON 对象）"
+
+#. module: odoo_dingtalk
+#: model:ir.model.fields,field_description:odoo_dingtalk.field_dingtalk_mcp_call_wizard__arguments
+msgid "Arguments (JSON)"
+msgstr "调用参数（JSON）"
+
+#. module: odoo_dingtalk
+#: model_terms:ir.ui.view,arch_db:odoo_dingtalk.view_dingtalk_setting_form
+msgid ""
+"Bots, work notifications, todo and calendar are exposed as cloud hosted MCP "
+"endpoints: each one has its own address and key, so they live under DingTalk"
+" &gt; MCP Services instead of this application record."
+msgstr "机器人消息、工作通知、待办与日历均由云端托管的 MCP 接入提供：每个服务都有独立地址与密钥，因此统一在「钉钉 &gt; MCP 服务」中维护，而不是本应用配置。"
+
+#. module: odoo_dingtalk
+#: model:ir.model.fields,field_description:odoo_dingtalk.field_dingtalk_mcp_server__log_ids
+#: model_terms:ir.ui.view,arch_db:odoo_dingtalk.view_dingtalk_mcp_server_form
+msgid "Call Logs"
+msgstr "调用日志"
+
+#. module: odoo_dingtalk
+#: model_terms:ir.ui.view,arch_db:odoo_dingtalk.view_dingtalk_mcp_call_wizard_form
+msgid "Call Tool"
+msgstr "调用工具"
+
+#. module: odoo_dingtalk
+#: model:ir.model.fields,field_description:odoo_dingtalk.field_dingtalk_mcp_log__user_id
+msgid "Called By"
+msgstr "调用人"
+
+#. module: odoo_dingtalk
+#: model_terms:ir.ui.view,arch_db:odoo_dingtalk.view_dingtalk_mcp_log_form
+#: model_terms:ir.ui.view,arch_db:odoo_dingtalk.view_dingtalk_mcp_log_tree
+msgid "Called On"
+msgstr "调用时间"
+
+#. module: odoo_dingtalk
+#: model:ir.model.fields,field_description:odoo_dingtalk.field_dingtalk_mcp_server__log_count
+#: model_terms:ir.ui.view,arch_db:odoo_dingtalk.view_dingtalk_mcp_server_form
+msgid "Calls"
+msgstr "调用次数"
+
+#. module: odoo_dingtalk
+#: model_terms:ir.ui.view,arch_db:odoo_dingtalk.view_dingtalk_department_synchronous_form
+#: model_terms:ir.ui.view,arch_db:odoo_dingtalk.view_dingtalk_employee_synchronous_form
+msgid "Cancel"
+msgstr "取消"
+
+#. module: odoo_dingtalk
+#: model_terms:ir.ui.view,arch_db:odoo_dingtalk.view_dingtalk_mcp_call_wizard_form
+#: model_terms:ir.ui.view,arch_db:odoo_dingtalk.view_dingtalk_mcp_guide_wizard_form
+msgid "Close"
+msgstr "关闭"
+
+#. module: odoo_dingtalk
+#: model:ir.model.fields,field_description:odoo_dingtalk.field_dingtalk_employee_synchronous_wizard__company_id
+#: model:ir.model.fields,field_description:odoo_dingtalk.field_dingtalk_mcp_log__company_id
+#: model:ir.model.fields,field_description:odoo_dingtalk.field_dingtalk_mcp_server__company_id
+#: model:ir.model.fields,field_description:odoo_dingtalk.field_dingtalk_mcp_tool__company_id
+#: model:ir.model.fields,field_description:odoo_dingtalk.field_dingtalk_setting__company_id
+#: model_terms:ir.ui.view,arch_db:odoo_dingtalk.view_dingtalk_mcp_server_search
+msgid "Company"
+msgstr "公司"
+
+#. module: odoo_dingtalk
+#: model:ir.model.fields,field_description:odoo_dingtalk.field_dingtalk_department_synchronous_wizard__company_id
+msgid "Company to Synchronize"
+msgstr "同步的公司"
+
+#. module: odoo_dingtalk
+#: model:ir.model.fields.selection,name:odoo_dingtalk.selection__dingtalk_mcp_server__state__connected
+#: model_terms:ir.ui.view,arch_db:odoo_dingtalk.view_dingtalk_mcp_server_search
+msgid "Connected"
+msgstr "已连接"
+
+#. module: odoo_dingtalk
+#. odoo-python
+#: code:addons/odoo_dingtalk/models/dingtalk_mcp_server.py:0
+msgid "Connected to %(name)s %(version)s (protocol %(protocol)s)."
+msgstr "已连接：%(name)s %(version)s（协议 %(protocol)s）。"
+
+#. module: odoo_dingtalk
+#: model_terms:ir.ui.view,arch_db:odoo_dingtalk.view_dingtalk_mcp_server_form
+msgid "Connection"
+msgstr "连接状态"
+
+#. module: odoo_dingtalk
+#. odoo-python
+#: code:addons/odoo_dingtalk/models/dingtalk_mcp_server.py:0
+msgid "Connection Failed"
+msgstr "连接失败"
+
+#. module: odoo_dingtalk
+#. odoo-python
+#: code:addons/odoo_dingtalk/models/dingtalk_mcp_server.py:0
+msgid "Connection Successful"
+msgstr "连接成功"
+
+#. module: odoo_dingtalk
+#: model_terms:ir.ui.view,arch_db:odoo_dingtalk.view_dingtalk_mcp_guide_wizard_form
+msgid "Create Configuration"
+msgstr "新建配置"
+
+#. module: odoo_dingtalk
+#: model:ir.model.fields,field_description:odoo_dingtalk.field_dingtalk_setting__is_create_dingtalk_user
+msgid "Create Users"
+msgstr "是否创建用户"
+
+#. module: odoo_dingtalk
+#: model:ir.model.fields,field_description:odoo_dingtalk.field_dingtalk_department_synchronous_wizard__create_uid
+#: model:ir.model.fields,field_description:odoo_dingtalk.field_dingtalk_employee_synchronous_wizard__create_uid
+#: model:ir.model.fields,field_description:odoo_dingtalk.field_dingtalk_mcp_call_wizard__create_uid
+#: model:ir.model.fields,field_description:odoo_dingtalk.field_dingtalk_mcp_guide_wizard__create_uid
+#: model:ir.model.fields,field_description:odoo_dingtalk.field_dingtalk_mcp_log__create_uid
+#: model:ir.model.fields,field_description:odoo_dingtalk.field_dingtalk_mcp_server__create_uid
+#: model:ir.model.fields,field_description:odoo_dingtalk.field_dingtalk_mcp_tool__create_uid
+#: model:ir.model.fields,field_description:odoo_dingtalk.field_dingtalk_setting__create_uid
+msgid "Created by"
+msgstr "创建人"
+
+#. module: odoo_dingtalk
+#: model:ir.model.fields,field_description:odoo_dingtalk.field_dingtalk_department_synchronous_wizard__create_date
+#: model:ir.model.fields,field_description:odoo_dingtalk.field_dingtalk_employee_synchronous_wizard__create_date
+#: model:ir.model.fields,field_description:odoo_dingtalk.field_dingtalk_mcp_call_wizard__create_date
+#: model:ir.model.fields,field_description:odoo_dingtalk.field_dingtalk_mcp_guide_wizard__create_date
+#: model:ir.model.fields,field_description:odoo_dingtalk.field_dingtalk_mcp_log__create_date
+#: model:ir.model.fields,field_description:odoo_dingtalk.field_dingtalk_mcp_server__create_date
+#: model:ir.model.fields,field_description:odoo_dingtalk.field_dingtalk_mcp_tool__create_date
+#: model:ir.model.fields,field_description:odoo_dingtalk.field_dingtalk_setting__create_date
+msgid "Created on"
+msgstr "创建时间"
+
+#. module: odoo_dingtalk
+#: model:ir.ui.menu,name:odoo_dingtalk.dingtalk_sync_menu
+msgid "Data Synchronization"
+msgstr "数据同步"
+
+#. module: odoo_dingtalk
+#: model:ir.model.fields,field_description:odoo_dingtalk.field_dingtalk_setting__dingtalk_default_passwd
+msgid "Default Password"
+msgstr "默认登录密码"
+
+#. module: odoo_dingtalk
+#: model:ir.model,name:odoo_dingtalk.model_hr_department
+msgid "Department"
+msgstr "部门"
+
+#. module: odoo_dingtalk
+#: model:ir.model.fields,field_description:odoo_dingtalk.field_hr_employee__dingtalk_leader
+msgid "Department Leader"
+msgstr "是否是部门的主管"
+
+#. module: odoo_dingtalk
+#: model:ir.ui.menu,name:odoo_dingtalk.dingtalk_department_synchronous_menu
+msgid "Department Synchronization"
+msgstr "部门数据同步"
+
+#. module: odoo_dingtalk
+#: model:ir.model.fields,field_description:odoo_dingtalk.field_dingtalk_mcp_tool__description
+#: model_terms:ir.ui.view,arch_db:odoo_dingtalk.view_dingtalk_mcp_tool_form
+msgid "Description"
+msgstr "说明"
+
+#. module: odoo_dingtalk
+#: model:ir.ui.menu,name:odoo_dingtalk.dingtalk_root_menu
+#: model_terms:ir.ui.view,arch_db:odoo_dingtalk.view_employee_form_inherit
+#: model_terms:ir.ui.view,arch_db:odoo_dingtalk.view_hr_department_form_inherit
+#: model_terms:ir.ui.view,arch_db:odoo_dingtalk.view_users_form_dingtalk
+msgid "DingTalk"
+msgstr "钉钉"
+
+#. module: odoo_dingtalk
+#: model:ir.actions.server,name:odoo_dingtalk.odoo_ir_sync_dingtalk_data_cron_ir_actions_server
+msgid "DingTalk - Scheduled Contact Synchronization"
+msgstr "钉钉 - 通讯录定时同步"
+
+#. module: odoo_dingtalk
+#: model:ir.model,name:odoo_dingtalk.model_dingtalk_setting
+msgid "DingTalk Application Configuration"
+msgstr "钉钉应用配置"
+
+#. module: odoo_dingtalk
+#: model:ir.model.fields,field_description:odoo_dingtalk.field_hr_employee__dingtalk_avatar_url
+msgid "DingTalk Avatar URL"
+msgstr "钉钉头像URL"
+
+#. module: odoo_dingtalk
+#: model:ir.model.fields,field_description:odoo_dingtalk.field_hr_department__dingtalk_id
+msgid "DingTalk Department ID"
+msgstr "钉钉部门ID"
+
+#. module: odoo_dingtalk
+#: model:ir.actions.act_window,name:odoo_dingtalk.dingtalk_department_synchronous_action
+msgid "DingTalk Department Synchronization"
+msgstr "钉钉部门同步"
+
+#. module: odoo_dingtalk
+#: model:ir.model,name:odoo_dingtalk.model_dingtalk_department_synchronous_wizard
+msgid "DingTalk Department Synchronization Wizard"
+msgstr "钉钉部门同步向导"
+
+#. module: odoo_dingtalk
+#: model:ir.model.fields,field_description:odoo_dingtalk.field_hr_employee__dingtalk_department_ids
+msgid "DingTalk Departments"
+msgstr "钉钉部门列表"
+
+#. module: odoo_dingtalk
+#: model:ir.actions.act_window,name:odoo_dingtalk.dingtalk_employee_synchronous_action
+msgid "DingTalk Employee Synchronization"
+msgstr "钉钉员工同步"
+
+#. module: odoo_dingtalk
+#: model:ir.model,name:odoo_dingtalk.model_dingtalk_employee_synchronous_wizard
+msgid "DingTalk Employee Synchronization Wizard"
+msgstr "钉钉员工同步向导"
+
+#. module: odoo_dingtalk
+#: model:ir.model.fields,field_description:odoo_dingtalk.field_dingtalk_mcp_server__job_number_header
+msgid "DingTalk Job Number"
+msgstr "钉钉工号"
+
+#. module: odoo_dingtalk
+#. odoo-python
+#: code:addons/odoo_dingtalk/wizard/dingtalk_mcp_guide_wizard.py:0
+msgid "DingTalk MCP"
+msgstr "钉钉 MCP"
+
+#. module: odoo_dingtalk
+#: model:ir.model,name:odoo_dingtalk.model_dingtalk_mcp_log
+msgid "DingTalk MCP Call Log"
+msgstr "钉钉 MCP 调用日志"
+
+#. module: odoo_dingtalk
+#: model:ir.model,name:odoo_dingtalk.model_dingtalk_mcp_server
+msgid "DingTalk MCP Server"
+msgstr "钉钉 MCP 服务"
+
+#. module: odoo_dingtalk
+#: model:ir.model,name:odoo_dingtalk.model_dingtalk_mcp_tool
+msgid "DingTalk MCP Tool"
+msgstr "钉钉 MCP 工具"
+
+#. module: odoo_dingtalk
+#: model:ir.model,name:odoo_dingtalk.model_dingtalk_mcp_call_wizard
+msgid "DingTalk MCP Tool Call"
+msgstr "钉钉 MCP 工具调用"
+
+#. module: odoo_dingtalk
+#: model:ir.model,name:odoo_dingtalk.model_dingtalk_mcp_guide_wizard
+#: model_terms:ir.ui.view,arch_db:odoo_dingtalk.view_dingtalk_mcp_guide_wizard_form
+msgid "DingTalk MCP Usage Guide"
+msgstr "钉钉 MCP 使用引导"
+
+#. module: odoo_dingtalk
+#: model:ir.model.fields,field_description:odoo_dingtalk.field_hr_department__dingtalk_parent_id
+msgid "DingTalk Parent Department ID"
+msgstr "钉钉父部门ID"
+
+#. module: odoo_dingtalk
+#. odoo-python
+#: code:addons/odoo_dingtalk/wizard/hr_employee_wizard.py:0
+msgid "DingTalk Synchronization"
+msgstr "钉钉同步通知"
+
+#. module: odoo_dingtalk
+#: model:ir.model.fields,field_description:odoo_dingtalk.field_dingtalk_mcp_server__user_id_header
+#: model:ir.model.fields,field_description:odoo_dingtalk.field_hr_employee__dingtalk_id
+#: model:ir.model.fields,field_description:odoo_dingtalk.field_res_users__dingtalk_user_id
+msgid "DingTalk User ID"
+msgstr "钉钉用户 ID"
+
+#. module: odoo_dingtalk
+#: model_terms:ir.ui.view,arch_db:odoo_dingtalk.view_dingtalk_mcp_server_form
+msgid "DingTalk bot messages"
+msgstr "钉钉机器人消息"
+
+#. module: odoo_dingtalk
+#: model:ir.model.fields,field_description:odoo_dingtalk.field_dingtalk_department_synchronous_wizard__display_name
+#: model:ir.model.fields,field_description:odoo_dingtalk.field_dingtalk_employee_synchronous_wizard__display_name
+#: model:ir.model.fields,field_description:odoo_dingtalk.field_dingtalk_mcp_call_wizard__display_name
+#: model:ir.model.fields,field_description:odoo_dingtalk.field_dingtalk_mcp_guide_wizard__display_name
+#: model:ir.model.fields,field_description:odoo_dingtalk.field_dingtalk_mcp_log__display_name
+#: model:ir.model.fields,field_description:odoo_dingtalk.field_dingtalk_mcp_server__display_name
+#: model:ir.model.fields,field_description:odoo_dingtalk.field_dingtalk_mcp_tool__display_name
+#: model:ir.model.fields,field_description:odoo_dingtalk.field_dingtalk_setting__display_name
+#: model:ir.model.fields,field_description:odoo_dingtalk.field_hr_department__display_name
+#: model:ir.model.fields,field_description:odoo_dingtalk.field_hr_employee__display_name
+#: model:ir.model.fields,field_description:odoo_dingtalk.field_res_users__display_name
+msgid "Display Name"
+msgstr "显示名称"
+
+#. module: odoo_dingtalk
+#: model:ir.model.fields,field_description:odoo_dingtalk.field_dingtalk_mcp_log__duration
+msgid "Duration (s)"
+msgstr "耗时（秒）"
+
+#. module: odoo_dingtalk
+#: model:ir.model,name:odoo_dingtalk.model_hr_employee
+msgid "Employee"
+msgstr "员工"
+
+#. module: odoo_dingtalk
+#: model:ir.model.fields,field_description:odoo_dingtalk.field_hr_employee__job_number
+msgid "Employee Number"
+msgstr "员工工号"
+
+#. module: odoo_dingtalk
+#: model:ir.ui.menu,name:odoo_dingtalk.dingtalk_employee_synchronous_menu
+msgid "Employee Synchronization"
+msgstr "员工数据同步"
+
+#. module: odoo_dingtalk
+#: model:ir.model.fields,field_description:odoo_dingtalk.field_dingtalk_mcp_server__masked_url
+msgid "Endpoint (masked)"
+msgstr "接入地址（已打码）"
+
+#. module: odoo_dingtalk
+#: model:ir.model.fields,field_description:odoo_dingtalk.field_hr_employee__dingtalk_admin
+msgid "Enterprise Administrator"
+msgstr "是否为企业管理员"
+
+#. module: odoo_dingtalk
+#: model:ir.model.fields,field_description:odoo_dingtalk.field_dingtalk_setting__corp_id
+msgid "Enterprise Corp ID"
+msgstr "企业CorpID"
+
+#. module: odoo_dingtalk
+#: model:ir.model.fields,field_description:odoo_dingtalk.field_dingtalk_setting__name
+msgid "Enterprise Name"
+msgstr "企业名称"
+
+#. module: odoo_dingtalk
+#: model:ir.model.fields,field_description:odoo_dingtalk.field_hr_employee__dingtalk_boss
+msgid "Enterprise Owner"
+msgstr "是否为企业的老板"
+
+#. module: odoo_dingtalk
+#: model:ir.model.fields,field_description:odoo_dingtalk.field_dingtalk_mcp_call_wizard__error
+#: model:ir.model.fields,field_description:odoo_dingtalk.field_dingtalk_mcp_log__error
+#: model:ir.model.fields.selection,name:odoo_dingtalk.selection__dingtalk_mcp_log__state__error
+#: model:ir.model.fields.selection,name:odoo_dingtalk.selection__dingtalk_mcp_server__state__error
+#: model_terms:ir.ui.view,arch_db:odoo_dingtalk.view_dingtalk_mcp_log_form
+msgid "Error"
+msgstr "错误信息"
+
+#. module: odoo_dingtalk
+#: model_terms:ir.ui.view,arch_db:odoo_dingtalk.view_dingtalk_mcp_log_search
+msgid "Errors"
+msgstr "有错误"
+
+#. module: odoo_dingtalk
+#: model_terms:ir.actions.act_window,help:odoo_dingtalk.dingtalk_mcp_server_act_window
+msgid ""
+"Every DingTalk MCP service (bot messages, work notifications, todo, "
+"calendar, AI sheets...) has its own Streamable HTTP endpoint with a key. "
+"Copy the address from the DingTalk MCP market, paste it here, then test the "
+"connection and synchronize the tools."
+msgstr "每个钉钉 MCP 服务（机器人消息、工作通知、待办、日历、AI 表格等）都有独立的 Streamable HTTP 接入地址与密钥。从钉钉 MCP 广场复制地址后粘贴到此处，再测试连接并同步工具。"
+
+#. module: odoo_dingtalk
+#: model:ir.model.fields,field_description:odoo_dingtalk.field_hr_employee__dingtalk_exclusive_account
+msgid "Exclusive Account"
+msgstr "是否专属帐号"
+
+#. module: odoo_dingtalk
+#: model:ir.model.fields,field_description:odoo_dingtalk.field_dingtalk_mcp_guide_wizard__content
+msgid "Guide"
+msgstr "引导内容"
+
+#. module: odoo_dingtalk
+#: model:ir.model.fields,field_description:odoo_dingtalk.field_dingtalk_department_synchronous_wizard__id
+#: model:ir.model.fields,field_description:odoo_dingtalk.field_dingtalk_employee_synchronous_wizard__id
+#: model:ir.model.fields,field_description:odoo_dingtalk.field_dingtalk_mcp_call_wizard__id
+#: model:ir.model.fields,field_description:odoo_dingtalk.field_dingtalk_mcp_guide_wizard__id
+#: model:ir.model.fields,field_description:odoo_dingtalk.field_dingtalk_mcp_log__id
+#: model:ir.model.fields,field_description:odoo_dingtalk.field_dingtalk_mcp_server__id
+#: model:ir.model.fields,field_description:odoo_dingtalk.field_dingtalk_mcp_tool__id
+#: model:ir.model.fields,field_description:odoo_dingtalk.field_dingtalk_setting__id
+#: model:ir.model.fields,field_description:odoo_dingtalk.field_hr_department__id
+#: model:ir.model.fields,field_description:odoo_dingtalk.field_hr_employee__id
+#: model:ir.model.fields,field_description:odoo_dingtalk.field_res_users__id
+msgid "ID"
+msgstr "ID"
+
+#. module: odoo_dingtalk
+#: model:ir.model.fields,field_description:odoo_dingtalk.field_dingtalk_mcp_tool__input_schema
+msgid "Input Schema"
+msgstr "入参结构"
+
+#. module: odoo_dingtalk
+#: model_terms:ir.ui.view,arch_db:odoo_dingtalk.view_dingtalk_mcp_tool_form
+msgid "Input Schema (JSON)"
+msgstr "入参结构（JSON）"
+
+#. module: odoo_dingtalk
+#: model:ir.model.fields,help:odoo_dingtalk.field_dingtalk_mcp_tool__input_schema
+msgid "JSON schema of the tool arguments, as published by the MCP server."
+msgstr "MCP 服务公布的调用参数 JSON Schema。"
+
+#. module: odoo_dingtalk
+#: model:ir.model.fields,field_description:odoo_dingtalk.field_dingtalk_mcp_server__last_check
+msgid "Last Check"
+msgstr "最近检测"
+
+#. module: odoo_dingtalk
+#: model:ir.model.fields,field_description:odoo_dingtalk.field_dingtalk_mcp_server__last_error
+#: model_terms:ir.ui.view,arch_db:odoo_dingtalk.view_dingtalk_mcp_server_form
+msgid "Last Error"
+msgstr "最近错误"
+
+#. module: odoo_dingtalk
+#: model:ir.model.fields,field_description:odoo_dingtalk.field_dingtalk_department_synchronous_wizard__write_uid
+#: model:ir.model.fields,field_description:odoo_dingtalk.field_dingtalk_employee_synchronous_wizard__write_uid
+#: model:ir.model.fields,field_description:odoo_dingtalk.field_dingtalk_mcp_call_wizard__write_uid
+#: model:ir.model.fields,field_description:odoo_dingtalk.field_dingtalk_mcp_guide_wizard__write_uid
+#: model:ir.model.fields,field_description:odoo_dingtalk.field_dingtalk_mcp_log__write_uid
+#: model:ir.model.fields,field_description:odoo_dingtalk.field_dingtalk_mcp_server__write_uid
+#: model:ir.model.fields,field_description:odoo_dingtalk.field_dingtalk_mcp_tool__write_uid
+#: model:ir.model.fields,field_description:odoo_dingtalk.field_dingtalk_setting__write_uid
+msgid "Last Updated by"
+msgstr "最后更新人"
+
+#. module: odoo_dingtalk
+#: model:ir.model.fields,field_description:odoo_dingtalk.field_dingtalk_department_synchronous_wizard__write_date
+#: model:ir.model.fields,field_description:odoo_dingtalk.field_dingtalk_employee_synchronous_wizard__write_date
+#: model:ir.model.fields,field_description:odoo_dingtalk.field_dingtalk_mcp_call_wizard__write_date
+#: model:ir.model.fields,field_description:odoo_dingtalk.field_dingtalk_mcp_guide_wizard__write_date
+#: model:ir.model.fields,field_description:odoo_dingtalk.field_dingtalk_mcp_log__write_date
+#: model:ir.model.fields,field_description:odoo_dingtalk.field_dingtalk_mcp_server__write_date
+#: model:ir.model.fields,field_description:odoo_dingtalk.field_dingtalk_mcp_tool__write_date
+#: model:ir.model.fields,field_description:odoo_dingtalk.field_dingtalk_setting__write_date
+msgid "Last Updated on"
+msgstr "最后更新时间"
+
+#. module: odoo_dingtalk
+#: model_terms:ir.ui.view,arch_db:odoo_dingtalk.view_dingtalk_setting_form
+msgid "MCP"
+msgstr "MCP"
+
+#. module: odoo_dingtalk
+#: model:ir.actions.act_window,name:odoo_dingtalk.dingtalk_mcp_log_act_window
+#: model:ir.ui.menu,name:odoo_dingtalk.dingtalk_mcp_log_menu
+msgid "MCP Call Logs"
+msgstr "MCP 调用日志"
+
+#. module: odoo_dingtalk
+#: model:ir.model.fields,field_description:odoo_dingtalk.field_dingtalk_mcp_server__server_url
+msgid "MCP Endpoint"
+msgstr "MCP 接入地址"
+
+#. module: odoo_dingtalk
+#. odoo-python
+#: code:addons/odoo_dingtalk/wizard/dingtalk_mcp_guide_wizard.py:0
+#: model:ir.model.fields,field_description:odoo_dingtalk.field_dingtalk_mcp_call_wizard__server_id
+#: model:ir.model.fields,field_description:odoo_dingtalk.field_dingtalk_mcp_guide_wizard__server_id
+#: model:ir.model.fields,field_description:odoo_dingtalk.field_dingtalk_mcp_log__server_id
+#: model:ir.model.fields,field_description:odoo_dingtalk.field_dingtalk_mcp_tool__server_id
+#: model_terms:ir.ui.view,arch_db:odoo_dingtalk.view_dingtalk_mcp_log_search
+#: model_terms:ir.ui.view,arch_db:odoo_dingtalk.view_dingtalk_mcp_tool_search
+msgid "MCP Server"
+msgstr "MCP 服务"
+
+#. module: odoo_dingtalk
+#. odoo-python
+#: code:addons/odoo_dingtalk/wizard/dingtalk_mcp_guide_wizard.py:0
+#: model:ir.actions.act_window,name:odoo_dingtalk.dingtalk_mcp_server_act_window
+#: model:ir.model.fields,field_description:odoo_dingtalk.field_dingtalk_setting__mcp_server_count
+#: model:ir.ui.menu,name:odoo_dingtalk.dingtalk_mcp_server_menu
+#: model_terms:ir.ui.view,arch_db:odoo_dingtalk.view_dingtalk_mcp_guide_wizard_form
+msgid "MCP Services"
+msgstr "MCP 服务"
+
+#. module: odoo_dingtalk
+#: model:ir.actions.act_window,name:odoo_dingtalk.dingtalk_mcp_tool_act_window
+#: model:ir.ui.menu,name:odoo_dingtalk.dingtalk_mcp_tool_menu
+msgid "MCP Tools"
+msgstr "MCP 工具"
+
+#. module: odoo_dingtalk
+#. odoo-python
+#: code:addons/odoo_dingtalk/models/dingtalk_mcp_server.py:0
+#: model:ir.actions.act_window,name:odoo_dingtalk.dingtalk_mcp_guide_wizard_act_window
+#: model:ir.ui.menu,name:odoo_dingtalk.dingtalk_mcp_guide_menu
+msgid "MCP Usage Guide"
+msgstr "MCP 使用引导"
+
+#. module: odoo_dingtalk
+#: model:ir.model.fields,field_description:odoo_dingtalk.field_dingtalk_mcp_server__name
+msgid "Name"
+msgstr "名称"
+
+#. module: odoo_dingtalk
+#. odoo-python
+#: code:addons/odoo_dingtalk/models/dingtalk_mcp_server.py:0
+msgid "No active DingTalk MCP server is configured for this company."
+msgstr "当前公司尚未配置可用的钉钉 MCP 服务。"
+
+#. module: odoo_dingtalk
+#: model:ir.model.fields.selection,name:odoo_dingtalk.selection__dingtalk_mcp_server__state__draft
+msgid "Not Connected"
+msgstr "未连接"
+
+#. module: odoo_dingtalk
+#: model:ir.model.fields,field_description:odoo_dingtalk.field_dingtalk_setting__description
+#: model_terms:ir.ui.view,arch_db:odoo_dingtalk.view_dingtalk_setting_form
+msgid "Notes"
+msgstr "备注"
+
+#. module: odoo_dingtalk
+#: model:ir.model.fields,field_description:odoo_dingtalk.field_dingtalk_mcp_server__tool_count
+msgid "Number of Tools"
+msgstr "工具数量"
+
+#. module: odoo_dingtalk
+#: model:ir.module.module,shortdesc:base.module_odoo_dingtalk
+msgid "Odoo - DingTalk"
+msgstr "Odoo - 钉钉"
+
+#. module: odoo_dingtalk
+#: model:ir.model.fields,help:odoo_dingtalk.field_dingtalk_mcp_server__api_key
+msgid ""
+"Only when the market gives the key apart from the address. It is appended as"
+" the key query parameter and never displayed in clear."
+msgstr "仅在广场把密钥与地址分开给出时才需要填写。密钥会作为 key 查询参数追加到地址末尾，界面中不会明文显示。"
+
+#. module: odoo_dingtalk
+#: model_terms:ir.ui.view,arch_db:odoo_dingtalk.view_dingtalk_mcp_guide_wizard_form
+msgid "Open MCP Market"
+msgstr "打开 MCP 广场"
+
+#. module: odoo_dingtalk
+#: model_terms:ir.actions.act_window,help:odoo_dingtalk.dingtalk_mcp_server_act_window
+msgid "Open the DingTalk MCP market"
+msgstr "打开钉钉 MCP 广场"
+
+#. module: odoo_dingtalk
+#: model:ir.model.fields,help:odoo_dingtalk.field_dingtalk_mcp_server__user_id_header
+msgid ""
+"Optional X-DingTalk-User-Id header, some services use it to identify the "
+"caller."
+msgstr "可选的 X-DingTalk-User-Id 请求头，部分服务用它识别调用者身份。"
+
+#. module: odoo_dingtalk
+#: model:ir.model.fields,help:odoo_dingtalk.field_dingtalk_mcp_server__job_number_header
+msgid "Optional X-DingTalk-User-Job-Number header."
+msgstr "可选的 X-DingTalk-User-Job-Number 请求头。"
+
+#. module: odoo_dingtalk
+#. odoo-python
+#: code:addons/odoo_dingtalk/models/hr_department.py:0
+#: code:addons/odoo_dingtalk/models/hr_employee.py:0
+msgid "Please configure the DingTalk application parameters first."
+msgstr "请先配置钉钉应用API参数！"
+
+#. module: odoo_dingtalk
+#. odoo-python
+#: code:addons/odoo_dingtalk/models/dingtalk_mcp_server.py:0
+msgid "Please fill the MCP endpoint first."
+msgstr "请先填写 MCP 接入地址。"
+
+#. module: odoo_dingtalk
+#: model:ir.model.fields,field_description:odoo_dingtalk.field_dingtalk_mcp_server__protocol_version
+msgid "Protocol Version"
+msgstr "协议版本"
+
+#. module: odoo_dingtalk
+#: model_terms:ir.ui.view,arch_db:odoo_dingtalk.view_dingtalk_mcp_server_form
+msgid "Read the usage guide"
+msgstr "查看使用引导"
+
+#. module: odoo_dingtalk
+#: model:ir.model.fields,field_description:odoo_dingtalk.field_dingtalk_mcp_log__response
+#: model_terms:ir.ui.view,arch_db:odoo_dingtalk.view_dingtalk_mcp_log_form
+msgid "Response"
+msgstr "返回内容"
+
+#. module: odoo_dingtalk
+#: model:ir.model.fields,field_description:odoo_dingtalk.field_dingtalk_mcp_call_wizard__result
+#: model_terms:ir.ui.view,arch_db:odoo_dingtalk.view_dingtalk_mcp_call_wizard_form
+msgid "Result"
+msgstr "调用结果"
+
+#. module: odoo_dingtalk
+#: model:ir.model.fields,field_description:odoo_dingtalk.field_dingtalk_mcp_server__sequence
+msgid "Sequence"
+msgstr "排序"
+
+#. module: odoo_dingtalk
+#: model:ir.model.fields,field_description:odoo_dingtalk.field_dingtalk_mcp_server__instructions
+msgid "Server Instructions"
+msgstr "服务说明"
+
+#. module: odoo_dingtalk
+#: model:ir.model.fields,field_description:odoo_dingtalk.field_dingtalk_mcp_server__server_name
+msgid "Server Name"
+msgstr "服务名称"
+
+#. module: odoo_dingtalk
+#: model:ir.model.fields,field_description:odoo_dingtalk.field_dingtalk_mcp_server__server_version
+msgid "Server Version"
+msgstr "服务版本"
+
+#. module: odoo_dingtalk
+#: model:ir.model.fields,field_description:odoo_dingtalk.field_dingtalk_mcp_log__state
+#: model:ir.model.fields,field_description:odoo_dingtalk.field_dingtalk_mcp_server__state
+#: model_terms:ir.ui.view,arch_db:odoo_dingtalk.view_dingtalk_mcp_server_search
+msgid "Status"
+msgstr "状态"
+
+#. module: odoo_dingtalk
+#: model:ir.model.fields,help:odoo_dingtalk.field_dingtalk_mcp_server__server_url
+msgid ""
+"Streamable HTTP endpoint copied from the DingTalk MCP market, for instance "
+"https://mcp-gw.dingtalk.com/server/xxxx?key=yyyy. The key is the access "
+"credential: keep the full address."
+msgstr "从钉钉 MCP 广场复制的 Streamable HTTP 接入地址，例如 https://mcp-gw.dingtalk.com/server/xxxx?key=yyyy。其中的 key 即访问凭证，请完整保留。"
+
+#. module: odoo_dingtalk
+#: model:ir.model.fields.selection,name:odoo_dingtalk.selection__dingtalk_mcp_log__state__success
+msgid "Success"
+msgstr "成功"
+
+#. module: odoo_dingtalk
+#. odoo-python
+#: code:addons/odoo_dingtalk/models/dingtalk_mcp_server.py:0
+msgid "Synchronization Failed"
+msgstr "同步失败"
+
+#. module: odoo_dingtalk
+#. odoo-python
+#: code:addons/odoo_dingtalk/wizard/hr_department_wizard.py:0
+msgid "Synchronization Result"
+msgstr "同步数据结果"
+
+#. module: odoo_dingtalk
+#: model:ir.module.module,summary:base.module_odoo_dingtalk
+msgid ""
+"Synchronize DingTalk organization, employees and users, and call DingTalk "
+"MCP services"
+msgstr "同步钉钉组织、员工与用户数据，并调用钉钉 MCP 服务"
+
+#. module: odoo_dingtalk
+#: model_terms:ir.ui.view,arch_db:odoo_dingtalk.view_dingtalk_department_synchronous_form
+#: model_terms:ir.ui.view,arch_db:odoo_dingtalk.view_dingtalk_employee_synchronous_form
+msgid "Synchronize Now"
+msgstr "立即同步"
+
+#. module: odoo_dingtalk
+#: model_terms:ir.ui.view,arch_db:odoo_dingtalk.view_dingtalk_mcp_server_form
+msgid "Synchronize Tools"
+msgstr "同步工具"
+
+#. module: odoo_dingtalk
+#. odoo-python
+#: code:addons/odoo_dingtalk/models/dingtalk_mcp_server.py:0
+msgid "Synchronize the tools to see what this server exposes."
+msgstr "先同步工具，查看该服务提供了哪些能力。"
+
+#. module: odoo_dingtalk
+#: model:ir.model.fields,field_description:odoo_dingtalk.field_hr_employee__dingtalk_avatar_synced_url
+msgid "Synchronized Avatar URL"
+msgstr "已同步的头像URL"
+
+#. module: odoo_dingtalk
+#: model_terms:ir.ui.view,arch_db:odoo_dingtalk.view_dingtalk_mcp_server_form
+msgid "Synchronized Tools"
+msgstr "已同步工具"
+
+#. module: odoo_dingtalk
+#: model:ir.model.fields,field_description:odoo_dingtalk.field_dingtalk_mcp_server__technical_html
+#: model_terms:ir.ui.view,arch_db:odoo_dingtalk.view_dingtalk_mcp_server_form
+msgid "Technical Notes"
+msgstr "技术说明"
+
+#. module: odoo_dingtalk
+#: model:ir.model.fields,help:odoo_dingtalk.field_dingtalk_mcp_tool__name
+msgid "Technical name sent to the MCP server, it is what tools/call expects."
+msgstr "发送给 MCP 服务的技术名称，即 tools/call 所需的 name。"
+
+#. module: odoo_dingtalk
+#: model:ir.model.fields,help:odoo_dingtalk.field_dingtalk_mcp_call_wizard__tool_name
+msgid "Technical name used by tools/call, prefilled from the tool list."
+msgstr "tools/call 使用的技术名称，已从工具列表预填。"
+
+#. module: odoo_dingtalk
+#: model_terms:ir.ui.view,arch_db:odoo_dingtalk.view_dingtalk_mcp_server_form
+msgid "Test Connection"
+msgstr "测试连接"
+
+#. module: odoo_dingtalk
+#. odoo-python
+#: code:addons/odoo_dingtalk/wizard/hr_department_wizard.py:0
+msgid "The DingTalk departments have been synchronized."
+msgstr "钉钉部门数据已同步完成！"
+
+#. module: odoo_dingtalk
+#. odoo-python
+#: code:addons/odoo_dingtalk/models/dingtalk_mcp_server.py:0
+msgid "The MCP endpoint must start with http:// or https://."
+msgstr "MCP 接入地址必须以 http:// 或 https:// 开头。"
+
+#. module: odoo_dingtalk
+#. odoo-python
+#: code:addons/odoo_dingtalk/models/dingtalk_mcp_server.py:0
+msgid "The MCP tool %(tool)s failed: %(error)s"
+msgstr "MCP 工具 %(tool)s 调用失败：%(error)s"
+
+#. module: odoo_dingtalk
+#. odoo-python
+#: code:addons/odoo_dingtalk/wizard/dingtalk_mcp_call_wizard.py:0
+msgid "The arguments are not valid JSON: %s"
+msgstr "调用参数不是合法的 JSON：%s"
+
+#. module: odoo_dingtalk
+#. odoo-python
+#: code:addons/odoo_dingtalk/wizard/dingtalk_mcp_call_wizard.py:0
+msgid "The arguments must be a JSON object, for instance {}."
+msgstr "调用参数必须是 JSON 对象，例如 {}。"
+
+#. module: odoo_dingtalk
+#: model_terms:ir.ui.view,arch_db:odoo_dingtalk.view_dingtalk_department_synchronous_form
+msgid ""
+"The department data will be synchronized from DingTalk. Please wait until it"
+" completes."
+msgstr "系统将从钉钉中同步部门数据至系统中，请等待系统同步完成！"
+
+#. module: odoo_dingtalk
+#. odoo-python
+#: code:addons/odoo_dingtalk/wizard/hr_employee_wizard.py:0
+msgid ""
+"The employee data is being synchronized in the background, please check the "
+"employees afterwards."
+msgstr "系统正在后台同步员工数据，请稍后在人员档案中查看。"
+
+#. module: odoo_dingtalk
+#: model_terms:ir.ui.view,arch_db:odoo_dingtalk.view_dingtalk_employee_synchronous_form
+msgid ""
+"The employee data will be synchronized from DingTalk. Please wait until it "
+"completes."
+msgstr "系统即将从钉钉中同步员工数据至系统中，请等待系统同步完成！"
+
+#. module: odoo_dingtalk
+#: model_terms:ir.ui.view,arch_db:odoo_dingtalk.view_dingtalk_mcp_server_form
+msgid ""
+"The endpoint looks like https://mcp-gw.dingtalk.com/server/xxxx?key=yyyy and"
+" the key is mandatory."
+msgstr "接入地址形如 https://mcp-gw.dingtalk.com/server/xxxx?key=yyyy，其中 key 为必填凭证。"
+
+#. module: odoo_dingtalk
+#: model_terms:ir.ui.view,arch_db:odoo_dingtalk.view_dingtalk_mcp_server_form
+msgid ""
+"The list comes from the tool list published by the server (tools/list). Run "
+"Synchronize Tools after the service changed on the DingTalk side; tools that"
+" disappear are archived, their call logs stay readable."
+msgstr "工具列表来自服务端发布的工具清单（tools/list）。钉钉侧服务变更后请重新执行「同步工具」；已消失的工具会被归档，其调用日志仍可查阅。"
+
+#. module: odoo_dingtalk
+#. odoo-python
+#: code:addons/odoo_dingtalk/models/dingtalk_mcp_server.py:0
+msgid ""
+"The server exposed no tool at all, check the permissions on DingTalk side."
+msgstr "该服务没有提供任何工具，请检查钉钉侧的权限配置。"
+
+#. module: odoo_dingtalk
+#. odoo-python
+#: code:addons/odoo_dingtalk/models/dingtalk_mcp_server.py:0
+msgid "The tool %s is not synchronized on this configuration."
+msgstr "工具 %s 未在该配置中同步。"
+
+#. module: odoo_dingtalk
+#: model:ir.model.fields,field_description:odoo_dingtalk.field_dingtalk_mcp_server__timeout
+msgid "Timeout (s)"
+msgstr "超时（秒）"
+
+#. module: odoo_dingtalk
+#: model:ir.model.fields,field_description:odoo_dingtalk.field_dingtalk_mcp_tool__title
+msgid "Title"
+msgstr "显示标题"
+
+#. module: odoo_dingtalk
+#: model_terms:ir.ui.view,arch_db:odoo_dingtalk.view_dingtalk_mcp_log_search
+msgid "Today"
+msgstr "今天"
+
+#. module: odoo_dingtalk
+#: model:ir.model.fields,field_description:odoo_dingtalk.field_dingtalk_mcp_call_wizard__tool_id
+#: model:ir.model.fields,field_description:odoo_dingtalk.field_dingtalk_mcp_log__tool_name
+#: model_terms:ir.ui.view,arch_db:odoo_dingtalk.view_dingtalk_mcp_log_search
+msgid "Tool"
+msgstr "工具"
+
+#. module: odoo_dingtalk
+#: model:ir.model.fields,field_description:odoo_dingtalk.field_dingtalk_mcp_call_wizard__tool_name
+#: model:ir.model.fields,field_description:odoo_dingtalk.field_dingtalk_mcp_tool__name
+msgid "Tool Name"
+msgstr "工具名称"
+
+#. module: odoo_dingtalk
+#: model:ir.model.fields,field_description:odoo_dingtalk.field_dingtalk_mcp_server__tool_ids
+#: model_terms:ir.ui.view,arch_db:odoo_dingtalk.view_dingtalk_mcp_server_form
+#: model_terms:ir.ui.view,arch_db:odoo_dingtalk.view_dingtalk_mcp_server_tree
+msgid "Tools"
+msgstr "工具"
+
+#. module: odoo_dingtalk
+#. odoo-python
+#: code:addons/odoo_dingtalk/models/dingtalk_mcp_server.py:0
+msgid "Tools Synchronized"
+msgstr "工具已同步"
+
+#. module: odoo_dingtalk
+#. odoo-python
+#: code:addons/odoo_dingtalk/models/dingtalk_mcp_server.py:0
+#: code:addons/odoo_dingtalk/wizard/dingtalk_mcp_call_wizard.py:0
+#: model:ir.actions.act_window,name:odoo_dingtalk.dingtalk_mcp_call_wizard_act_window
+#: model_terms:ir.ui.view,arch_db:odoo_dingtalk.view_dingtalk_mcp_call_wizard_form
+msgid "Try a MCP Tool"
+msgstr "试运行 MCP 工具"
+
+#. module: odoo_dingtalk
+#: model_terms:ir.ui.view,arch_db:odoo_dingtalk.view_dingtalk_mcp_server_form
+msgid "Try a Tool"
+msgstr "试运行工具"
+
+#. module: odoo_dingtalk
+#. odoo-python
+#: code:addons/odoo_dingtalk/wizard/hr_employee_wizard.py:0
+msgid "Unable to start the DingTalk employee synchronization: %s"
+msgstr "启动钉钉员工同步失败：%s"
+
+#. module: odoo_dingtalk
+#. odoo-python
+#: code:addons/odoo_dingtalk/wizard/hr_department_wizard.py:0
+msgid "Unable to synchronize the DingTalk departments: %s"
+msgstr "同步钉钉部门数据失败: %s"
+
+#. module: odoo_dingtalk
+#: model:ir.model.fields,help:odoo_dingtalk.field_dingtalk_mcp_tool__active
+msgid "Unchecked when the tool disappears from the server tool list."
+msgstr "当工具从服务端列表中消失时自动取消勾选。"
+
+#. module: odoo_dingtalk
+#: model:ir.model.fields,field_description:odoo_dingtalk.field_dingtalk_mcp_server__guide_html
+#: model_terms:ir.ui.view,arch_db:odoo_dingtalk.view_dingtalk_mcp_server_form
+msgid "Usage Guide"
+msgstr "使用引导"
+
+#. module: odoo_dingtalk
+#: model:ir.model.fields,field_description:odoo_dingtalk.field_dingtalk_setting__is_get_emp_avatar
+msgid "Use DingTalk Avatar"
+msgstr "是否使用钉钉头像"
+
+#. module: odoo_dingtalk
+#: model:ir.model,name:odoo_dingtalk.model_res_users
+msgid "User"
+msgstr "用户"
+
+#. module: odoo_dingtalk
+#: model:ir.model.fields,field_description:odoo_dingtalk.field_dingtalk_mcp_server__verify_ssl
+msgid "Verify SSL Certificate"
+msgstr "校验 SSL 证书"
+
+#. module: odoo_dingtalk
+#: model_terms:ir.ui.view,arch_db:odoo_dingtalk.view_dingtalk_mcp_server_search
+msgid "With Errors"
+msgstr "有错误"
+
+#. module: odoo_dingtalk
+#: model_terms:ir.ui.view,arch_db:odoo_dingtalk.view_dingtalk_mcp_server_form
+msgid "https://mcp-gw.dingtalk.com/server/xxxx?key=yyyy"
+msgstr "https://mcp-gw.dingtalk.com/server/xxxx?key=yyyy"
+
+#. module: odoo_dingtalk
+#. odoo-python
+#: code:addons/odoo_dingtalk/models/dingtalk_mcp_server.py:0
+msgid "the MCP server"
+msgstr "MCP 服务"
+
+#. module: odoo_dingtalk
+#: model_terms:ir.ui.view,arch_db:odoo_dingtalk.view_dingtalk_mcp_call_wizard_form
+msgid "{\"text\": \"Hello from Odoo\"}"
+msgstr "{\"text\": \"来自 Odoo 的问候\"}"
