@@ -1,0 +1,76 @@
+<?xml version="1.0" encoding="utf-8"?>
+<odoo>
+
+    <record id="view_dingtalk_mcp_log_tree" model="ir.ui.view">
+        <field name="name">dingtalk.mcp.log.list</field>
+        <field name="model">dingtalk.mcp.log</field>
+        <field name="arch" type="xml">
+            <list create="0" edit="0" decoration-danger="state == 'error'">
+                <field name="create_date" string="Called On"/>
+                <field name="server_id"/>
+                <field name="tool_name"/>
+                <field name="duration"/>
+                <field name="state" widget="badge"
+                       decoration-success="state == 'success'"
+                       decoration-danger="state == 'error'"/>
+                <field name="user_id" optional="show"/>
+            </list>
+        </field>
+    </record>
+
+    <record id="view_dingtalk_mcp_log_form" model="ir.ui.view">
+        <field name="name">dingtalk.mcp.log.form</field>
+        <field name="model">dingtalk.mcp.log</field>
+        <field name="arch" type="xml">
+            <form create="0" edit="0">
+                <sheet>
+                    <group>
+                        <group>
+                            <field name="server_id"/>
+                            <field name="tool_name"/>
+                            <field name="state"/>
+                        </group>
+                        <group>
+                            <field name="create_date" string="Called On"/>
+                            <field name="duration"/>
+                            <field name="user_id"/>
+                        </group>
+                    </group>
+                    <group string="Arguments">
+                        <field name="arguments" nolabel="1" readonly="1"/>
+                    </group>
+                    <group string="Response" invisible="not response">
+                        <field name="response" nolabel="1" readonly="1"/>
+                    </group>
+                    <group string="Error" invisible="not error">
+                        <field name="error" nolabel="1" readonly="1"/>
+                    </group>
+                </sheet>
+            </form>
+        </field>
+    </record>
+
+    <record id="view_dingtalk_mcp_log_search" model="ir.ui.view">
+        <field name="name">dingtalk.mcp.log.search</field>
+        <field name="model">dingtalk.mcp.log</field>
+        <field name="arch" type="xml">
+            <search>
+                <field name="tool_name"/>
+                <field name="server_id"/>
+                <filter name="filter_error" string="Errors" domain="[('state', '=', 'error')]"/>
+                <separator/>
+                <filter name="filter_today" string="Today"
+                        domain="[('create_date', '&gt;=', (context_today()).strftime('%Y-%m-%d'))]"/>
+                <filter name="group_server" string="MCP Server" context="{'group_by': 'server_id'}"/>
+                <filter name="group_tool" string="Tool" context="{'group_by': 'tool_name'}"/>
+            </search>
+        </field>
+    </record>
+
+    <record id="dingtalk_mcp_log_act_window" model="ir.actions.act_window">
+        <field name="name">MCP Call Logs</field>
+        <field name="res_model">dingtalk.mcp.log</field>
+        <field name="view_mode">list,form</field>
+    </record>
+
+</odoo>
