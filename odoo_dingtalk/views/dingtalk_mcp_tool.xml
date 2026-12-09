@@ -1,0 +1,63 @@
+<?xml version="1.0" encoding="utf-8"?>
+<odoo>
+
+    <record id="view_dingtalk_mcp_tool_tree" model="ir.ui.view">
+        <field name="name">dingtalk.mcp.tool.list</field>
+        <field name="model">dingtalk.mcp.tool</field>
+        <field name="arch" type="xml">
+            <list create="0" decoration-muted="not active">
+                <field name="server_id"/>
+                <field name="name"/>
+                <field name="title"/>
+                <field name="company_id" groups="base.group_multi_company" optional="hide"/>
+                <field name="active" widget="boolean_toggle"/>
+            </list>
+        </field>
+    </record>
+
+    <record id="view_dingtalk_mcp_tool_form" model="ir.ui.view">
+        <field name="name">dingtalk.mcp.tool.form</field>
+        <field name="model">dingtalk.mcp.tool</field>
+        <field name="arch" type="xml">
+            <form create="0" edit="0">
+                <sheet>
+                    <group>
+                        <group>
+                            <field name="server_id"/>
+                            <field name="name"/>
+                            <field name="title"/>
+                            <field name="active"/>
+                        </group>
+                    </group>
+                    <group string="Description">
+                        <field name="description" nolabel="1" readonly="1"/>
+                    </group>
+                    <group string="Input Schema (JSON)">
+                        <field name="input_schema" nolabel="1" readonly="1"/>
+                    </group>
+                </sheet>
+            </form>
+        </field>
+    </record>
+
+    <record id="view_dingtalk_mcp_tool_search" model="ir.ui.view">
+        <field name="name">dingtalk.mcp.tool.search</field>
+        <field name="model">dingtalk.mcp.tool</field>
+        <field name="arch" type="xml">
+            <search>
+                <field name="name"/>
+                <field name="title"/>
+                <field name="server_id"/>
+                <filter name="filter_archived" string="Archived" domain="[('active', '=', False)]"/>
+                <filter name="group_server" string="MCP Server" context="{'group_by': 'server_id'}"/>
+            </search>
+        </field>
+    </record>
+
+    <record id="dingtalk_mcp_tool_act_window" model="ir.actions.act_window">
+        <field name="name">MCP Tools</field>
+        <field name="res_model">dingtalk.mcp.tool</field>
+        <field name="view_mode">list,form</field>
+    </record>
+
+</odoo>
