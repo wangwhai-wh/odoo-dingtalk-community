@@ -2,8 +2,8 @@
 
 **模块**：`odoo_dingtalk`（Odoo - 钉钉）
 **版本**：20.0.3.1.0
-**部署实例**：`192.168.10.128`（Ubuntu 24.04，Odoo 20，数据库 `test11`）
-**后端入口**：http://192.168.10.128:8069
+**部署实例**：`<服务器IP>`（Ubuntu 24.04，Odoo 20，数据库 `test11`）
+**后端入口**：http://<服务器IP>:8069
 
 ---
 
@@ -112,7 +112,7 @@ schema = self.env['dingtalk.mcp.server'].get_tool_schema(
 
 | 项 | 值 |
 | --- | --- |
-| 服务器 | `192.168.10.128`（用户 `wangwhai`，sudo 需密码） |
+| 服务器 | `<服务器IP>`（用户 `<SSH用户>`，sudo 需密码） |
 | 插件目录 | `/opt/odoo-addons/odoo_dingtalk` |
 | Odoo 配置 | `/etc/odoo/odoo.conf`，服务名 `odoo`，运行用户 `odoo` |
 | 数据库 | `test11`（配置里 `dbfilter = ^test11$`，只能用这个库访问） |
@@ -169,7 +169,7 @@ sudo systemctl start odoo
 
 ## 八、本次部署验证记录
 
-环境：`192.168.10.128`，Odoo 20.0-20261205，库 `test11`。
+环境：`<服务器IP>`，Odoo 20.0-20261205，库 `test11`。
 
 | 检查项 | 结果 |
 | --- | --- |
