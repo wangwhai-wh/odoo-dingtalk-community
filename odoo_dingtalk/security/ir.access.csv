@@ -1,0 +1,9 @@
+id,name,model_id,group_id/id,operation,domain
+access_dingtalk_setting,dingtalk.setting,dingtalk.setting,base.group_system,crud,
+access_dingtalk_department_synchronous_wizard,dingtalk.department.synchronous.wizard,dingtalk.department.synchronous.wizard,hr.group_hr_manager,crud,
+access_dingtalk_employee_synchronous_wizard,dingtalk.employee.synchronous.wizard,dingtalk.employee.synchronous.wizard,hr.group_hr_manager,crud,
+access_dingtalk_mcp_server,dingtalk.mcp.server,dingtalk.mcp.server,base.group_system,crud,
+access_dingtalk_mcp_tool,dingtalk.mcp.tool,dingtalk.mcp.tool,base.group_system,crud,
+access_dingtalk_mcp_log,dingtalk.mcp.log,dingtalk.mcp.log,base.group_system,crud,
+access_dingtalk_mcp_call_wizard,dingtalk.mcp.call.wizard,dingtalk.mcp.call.wizard,base.group_system,crud,
+access_dingtalk_mcp_guide_wizard,dingtalk.mcp.guide.wizard,dingtalk.mcp.guide.wizard,base.group_system,crud,
