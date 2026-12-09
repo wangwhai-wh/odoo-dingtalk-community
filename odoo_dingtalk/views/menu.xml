@@ -1,0 +1,10 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<odoo>
+
+    <menuitem name="DingTalk" id="dingtalk_root_menu" sequence="5" groups="base.group_system"
+              parent="base.menu_administration"/>
+
+    <menuitem id="dingtalk_sync_menu" name="Data Synchronization" groups="hr.group_hr_manager"
+              parent="hr.menu_hr_root" sequence="50"/>
+
+</odoo>
