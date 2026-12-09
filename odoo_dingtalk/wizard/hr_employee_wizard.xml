@@ -1,0 +1,35 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<odoo>
+
+    <record id="view_dingtalk_employee_synchronous_form" model="ir.ui.view">
+        <field name="name">DingTalk Employee Synchronization</field>
+        <field name="model">dingtalk.employee.synchronous.wizard</field>
+        <field name="arch" type="xml">
+            <form>
+                <div class="alert alert-info" role="alert">
+                    <p>The employee data will be synchronized from DingTalk. Please wait until it completes.</p>
+                </div>
+                <group col="1">
+                    <group>
+                        <field name="company_id" options="{'no_create': True, 'no_open': True}"/>
+                    </group>
+                </group>
+                <footer>
+                    <button string="Synchronize Now" name="on_synchronous" type="object" class="oe_highlight"/>
+                    <button string="Cancel" class="btn btn-secondary" special="cancel"/>
+                </footer>
+            </form>
+        </field>
+    </record>
+
+    <record id="dingtalk_employee_synchronous_action" model="ir.actions.act_window">
+        <field name="name">DingTalk Employee Synchronization</field>
+        <field name="res_model">dingtalk.employee.synchronous.wizard</field>
+        <field name="view_mode">form</field>
+        <field name="target">new</field>
+    </record>
+
+    <menuitem name="Employee Synchronization" id="dingtalk_employee_synchronous_menu"
+              parent="dingtalk_sync_menu" sequence="2" action="dingtalk_employee_synchronous_action"/>
+
+</odoo>
