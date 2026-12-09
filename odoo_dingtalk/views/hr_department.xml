@@ -1,0 +1,22 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<odoo>
+
+    <record id="view_hr_department_form_inherit" model="ir.ui.view">
+        <field name="name">hr.department.form.dingtalk</field>
+        <field name="model">hr.department</field>
+        <field name="inherit_id" ref="hr.view_department_form"/>
+        <field name="arch" type="xml">
+            <xpath expr="//sheet" position="inside">
+                <group string="DingTalk" col="2">
+                    <group>
+                        <field name="dingtalk_id" readonly="1"/>
+                    </group>
+                    <group>
+                        <field name="dingtalk_parent_id" readonly="1"/>
+                    </group>
+                </group>
+            </xpath>
+        </field>
+    </record>
+
+</odoo>
