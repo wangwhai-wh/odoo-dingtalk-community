@@ -1,0 +1,13 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<odoo>
+
+    <menuitem id="dingtalk_mcp_server_menu" name="MCP Services" parent="dingtalk_root_menu"
+              sequence="2" action="dingtalk_mcp_server_act_window"/>
+    <menuitem id="dingtalk_mcp_tool_menu" name="MCP Tools" parent="dingtalk_root_menu"
+              sequence="3" action="dingtalk_mcp_tool_act_window"/>
+    <menuitem id="dingtalk_mcp_log_menu" name="MCP Call Logs" parent="dingtalk_root_menu"
+              sequence="4" action="dingtalk_mcp_log_act_window"/>
+    <menuitem id="dingtalk_mcp_guide_menu" name="MCP Usage Guide" parent="dingtalk_root_menu"
+              sequence="5" action="dingtalk_mcp_guide_wizard_act_window"/>
+
+</odoo>
