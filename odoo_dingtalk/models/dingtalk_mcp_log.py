@@ -14,7 +14,7 @@ class DingtalkMcpLog(models.Model):
     arguments = fields.Text(string='Arguments')
     response = fields.Text(string='Response')
     duration = fields.Float(string='Duration (s)', digits=(6, 3))
-    state = fields.Selection([('success', 'Success'), ('error', 'Error')],
+    state = fields.Selection([('success', 'Success'), ('error', 'Failed')],
                              string='Status', default='success')
     error = fields.Text(string='Error')
     user_id = fields.Many2one('res.users', string='Called By', readonly=True,
