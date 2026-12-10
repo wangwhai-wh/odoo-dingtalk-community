@@ -475,11 +475,15 @@ msgstr "是否为企业的老板"
 #. module: odoo_dingtalk
 #: model:ir.model.fields,field_description:odoo_dingtalk.field_dingtalk_mcp_call_wizard__error
 #: model:ir.model.fields,field_description:odoo_dingtalk.field_dingtalk_mcp_log__error
-#: model:ir.model.fields.selection,name:odoo_dingtalk.selection__dingtalk_mcp_log__state__error
 #: model:ir.model.fields.selection,name:odoo_dingtalk.selection__dingtalk_mcp_server__state__error
 #: model_terms:ir.ui.view,arch_db:odoo_dingtalk.view_dingtalk_mcp_log_form
 msgid "Error"
-msgstr "错误信息"
+msgstr "错误"
+
+#. module: odoo_dingtalk
+#: model:ir.model.fields.selection,name:odoo_dingtalk.selection__dingtalk_mcp_log__state__error
+msgid "Failed"
+msgstr "失败"
 
 #. module: odoo_dingtalk
 #: model_terms:ir.ui.view,arch_db:odoo_dingtalk.view_dingtalk_mcp_log_search
