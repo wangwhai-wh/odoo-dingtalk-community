@@ -8,6 +8,9 @@
 
 当前分支：**Odoo 20.0**（由 18.0 版本升级而来，升级要点见 `UPGRADE-20.0.md`）。
 
+> 本项目是社区维护分支，起源于 [cd-feng/odoo-dingtalk](https://github.com/cd-feng)（作者 XueFeng.Su），
+> 在 20.0 分支上补充了钉钉 MCP 服务的接入层与中文化，遵循与上游一致的 AGPL-3 许可。
+
 ## 功能
 
 通讯录同步：
@@ -28,6 +31,19 @@
 - **调用日志**记录入参、返回、耗时、结果，便于排错
 - 内置**使用引导**与**技术说明**（后台页签 + 使用引导弹窗），另有离线文档 `MCP-GUIDE.md`
 - 其他模块可通过 `call_tool_for_company()` 复用同一套配置
+
+## 文档
+
+| 文档 | 适合谁 | 内容 |
+| --- | --- | --- |
+| [钉钉MCP接入-用户指南](docs/钉钉MCP接入-用户指南.md) | 业务 / 实施 | 五分钟在后台接一个 MCP 服务，参数怎么写、日志怎么看、常见问题 |
+| [钉钉MCP接入-技术指导文档](docs/钉钉MCP接入-技术指导文档.md) | 开发 / 运维 | 代码结构、数据模型、协议客户端要点、独立 venv 部署、中文化坑、实测结论 |
+| [钉钉MCP接入-使用文档](docs/钉钉MCP接入-使用文档.md) | 交付存档 | 3.0.0 升级做了什么、部署与回滚、验证记录 |
+| [MCP-GUIDE.md](MCP-GUIDE.md) | 所有人 | 离线版接入说明（协议、curl 示例、错误码表） |
+| [UPGRADE-20.0.md](UPGRADE-20.0.md) | 迁移者 | 从 18.0 升到 20.0 的改动清单 |
+
+文档里的截图位于 `screenshots/`（8 张后台实拍）；仓库主目录下也提供了一份可直接安装的
+`odoo_dingtalk-20.0.3.1.0.zip`。
 
 ## 钉钉 MCP 服务（3.0.0 起）
 
@@ -120,6 +136,23 @@ result = self.env['dingtalk.mcp.server'].sudo().call_tool_for_company(
 - 应用配置、MCP 服务 / 工具 / 调用日志：仅管理员（`base.group_system`）
 - 数据同步菜单/向导：人事管理员（`hr.group_hr_manager`）
 
+## 参与贡献
+
+欢迎 Issue / PR：
+
+1. Fork 仓库并在自己的分支上改（分支名建议 `feat/xxx`、`fix/xxx`）
+2. 模块目录只放代码与最小演示数据，不要把真实企业信息（CorpId、AppSecret、MCP key、内网 IP、账号密码）提交上去
+3. 提交前自检：`python -m py_compile` 能过、XML 能解析、界面新增文案同步更新 `i18n/zh_CN.po`
+4. 提 PR 时写明复现步骤与测试环境（Odoo 版本、是否实测过页面）
+
 ## 协议
 
-AGPL-3
+本项目遵循 **GNU Affero General Public License v3.0（AGPL-3.0-or-later）**，与 `__manifest__.py` 中的
+`"license": "AGPL-3"` 一致，也与上游 odoo_dingtalk 保持一致。
+
+- 许可声明见仓库根目录的 [LICENSE](LICENSE)
+- 许可证全文：https://www.gnu.org/licenses/agpl-3.0.txt
+- 要点：可以自由使用、修改、分发；修改后的版本通过网络提供服务时，需向使用者提供完整源码
+
+Copyright (C) XueFeng.Su and contributors（上游 odoo_dingtalk）
+Copyright (C) 2026 wangwhai-wh（Odoo 20 分支与钉钉 MCP 接入）
