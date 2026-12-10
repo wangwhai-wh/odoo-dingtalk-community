@@ -49,7 +49,8 @@ class DingtalkMcpServer(models.Model):
              "The key is the access credential: keep the full address.")
     api_key = fields.Char(
         string='Access Key',
-        help="Only when the market gives the key apart from the address. It is appended as the key query parameter and never displayed in clear.")
+        help="Only when the market gives the key apart from the address. "
+             "It is appended as the key query parameter and never displayed in clear.")
     user_id_header = fields.Char(
         string='DingTalk User ID',
         help="Optional X-DingTalk-User-Id header, some services use it to identify the caller.")
